@@ -1,0 +1,68 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:'Poppins', sans-serif;
+    background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #ffdde1, #ffc3a0);
+    background-size:400% 400%;
+    animation: gradientBG 10s ease infinite;
+}
+
+/* Animated background */
+@keyframes gradientBG {
+    0% { background-position:0% 50%; }
+    50% { background-position:100% 50%; }
+    100% { background-position:0% 50%; }
+}
+
+/* Glass love box */
+.container{
+    text-align:center;
+    padding:40px;
+    border-radius:25px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(15px);
+    box-shadow:0 0 30px rgba(255,0,120,0.4);
+    color:white;
+}
+
+/* Romantic title */
+.title{
+    font-family:'Great Vibes', cursive;
+    font-size:3.5em;
+    text-shadow:0 0 15px rgba(255,0,120,0.9);
+    margin-bottom:20px;
+}
+
+/* Typing text */
+#typing{
+    font-size:1.2em;
+    min-height:70px;
+    letter-spacing:1px;
+}
+
+/* Floating emojis */
+.floating{
+    position:absolute;
+    animation: floatUp linear infinite;
+    opacity:0.9;
+}
+
+@keyframes floatUp {
+    from{
+        transform:translateY(100vh) rotate(0deg);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-20vh) rotate(360deg);
+        opacity:0;
+    }
+}
